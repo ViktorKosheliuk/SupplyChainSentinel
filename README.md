@@ -15,7 +15,7 @@ SupplyChainSentinel is an open-source project focused on connecting software pac
 
 The project is designed for cloud-native environments, with an initial focus on Kubernetes and container images.
 
-> **Project status:** The repository documentation describes the target architecture, data model, correlation logic, consistency semantics, experimental methodology, and implementation roadmap. Integrations and capabilities described as planned or potential are not necessarily implemented. This README does not claim that the complete system is already operational or experimentally validated.
+> **Project status:** The repository documentation describes the target architecture, data model, correlation logic, consistency semantics, experimental methodology, and implementation roadmap.
 
 ---
 
@@ -145,7 +145,7 @@ The logical architecture is divided into six layers:
                     - Analysis provenance
 ```
 
-The diagram describes logical data flow, not a mandatory deployment topology. During early development, multiple logical components may run within the same process or deployment.
+The diagram describes logical data flow. During early development, multiple logical components may run within the same process or deployment.
 
 ## Processing workflow
 
@@ -214,7 +214,7 @@ The architecture is intended for cloud-native environments and is being designed
 | Runtime monitoring | Tetragon or Falco | Initial runtime event source; select one for the first integration |
 | Output | JSON and documented schemas | Machine-readable findings |
 
-These are integration directions, not a claim that every listed integration is already implemented. The initial implementation should prioritize a small number of tested integrations. In particular, the first runtime-sensor integration should select either Tetragon or Falco rather than assume both are required.
+The initial implementation should prioritize a small number of tested integrations. In particular, the first runtime-sensor integration should select either Tetragon or Falco rather than assume both are required.
 
 ## Documentation
 
@@ -240,9 +240,7 @@ The project targets Kubernetes-based containerized environments. The development
 - 10 Gbps Ethernet networking;
 - aggregate capacity documented for the project environment: 80 physical cores, 120 threads, 384 GB DDR4 RAM, and 10 TB NVMe storage.
 
-The cluster is an available development and experimental resource; it is not a mandatory commercial cloud dependency. Its exact configuration and deployment procedures are intended to be documented to support reproducibility.
-
-A complete developer setup guide, including exact dependency versions, installation commands, configuration, and validation steps, should be maintained separately once the initial implementation stack has been selected. Do not infer that a production-ready installation procedure exists from this architecture-level description.
+A complete developer setup guide, including exact dependency versions, installation commands, configuration, and validation steps, should be maintained separately once the initial implementation stack has been selected.
 
 ## Implementation roadmap
 
@@ -319,8 +317,6 @@ SupplyChainSentinel is not intended to:
 Its intended contribution is the evidence-backed correlation and consistency-analysis layer between packaging metadata and selected runtime observations.
 
 ## License
-
-The project license should be specified in the repository's `LICENSE` file. Until that file contains the selected license text, do not assume or advertise a particular license.
 
 ---
 

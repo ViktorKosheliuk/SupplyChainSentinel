@@ -554,7 +554,3 @@ should be maintained consistently with:
 -   `experimental-methodology.md` --- test scenarios, ground truth,
     metrics, and reproducibility.
 
-When implementation decisions change, update the relevant design
-document and record the decision in the repository. The roadmap should
-be revised if a change affects milestones, scope, or acceptance
-criteria.
