@@ -2,6 +2,15 @@
 
 **An Open-Source Runtime Security Metadata Collector for Containerized Software Supply Chains**
 
+![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)
+![Python](https://img.shields.io/badge/Python-3.11-blue.svg)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-24.04-E95420.svg?logo=ubuntu&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-Containerized-326CE5.svg?logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED.svg?logo=docker&logoColor=white)
+![SBOM](https://img.shields.io/badge/SBOM-SPDX%20%7C%20CycloneDX-orange.svg)
+![GitHub](https://img.shields.io/badge/Source-GitHub-181717.svg?logo=github&logoColor=white)
+![Status](https://img.shields.io/badge/Project-Under%20Development-yellow.svg)
+
 SupplyChainSentinel is an open-source project focused on connecting software packaging metadata with evidence collected from running containerized workloads. Its central research and engineering objective is to determine whether runtime observations can be reliably attributed to packages declared in a Software Bill of Materials (SBOM), and to identify evidence-backed inconsistencies between declared software composition and observed execution.
 
 The project is designed for cloud-native environments, with an initial focus on Kubernetes and container images.
